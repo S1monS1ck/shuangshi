@@ -4,6 +4,12 @@
 
 网站：https://S1monS1ck.github.io/shuangshi/
 
+## 枋湖校区建模参考包
+
+[在线预览](https://s1mons1ck.github.io/shuangshi/model/) · [下载 ZIP](https://s1mons1ck.github.io/shuangshi/model/fanghu.zip) · [读取 JSON](https://s1mons1ck.github.io/shuangshi/model/model.json) · [文件与源码](pages-preview/model/)
+
+包含分层 DXF、可拉伸的 OBJ 建筑平面、SVG、底图和校园实景。实际尺寸、朝向与层高需另行校准。
+
 ## 更新与部署
 
 网页源码和图片位于 `pages-preview/`。修改后推送到 `main` 分支，GitHub Actions 会自动将此目录发布到 GitHub Pages。

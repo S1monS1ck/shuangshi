@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f6ef">
+<title>枋湖校区建模参考包 · 雙拾</title>
+<meta name="description" content="厦门双十中学枋湖校区平面图、建筑轮廓、CAD 图层、OBJ 平面与绘图源码。">
+<meta property="og:title" content="雙拾 · 枋湖校区建模参考包">
+<meta property="og:image" content="https://s1mons1ck.github.io/shuangshi/model/overview.png">
+<style>
+:root{--paper:#f7f6ef;--ink:#173d37;--line:#c1cec1;--accent:#a04829;--soft:#47655b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Microsoft YaHei","PingFang SC",sans-serif}
+main{margin:auto;width:min(1160px,91%)}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header,nav,section,.buttons,.files,footer{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+header,section,footer,.files{justify-content:space-between}header{padding:22px 0;border-bottom:1px solid var(--line)}
+header a, .files a, .buttons a{text-decoration:none}header strong{font-size:26px;font-family:serif;letter-spacing:.08em}
+nav,footer{font-size:14px;color:var(--soft)}small{color:var(--accent);letter-spacing:.16em;font-size:13px;font-weight:600}
+section{padding:42px 0 30px}h1{font-size:clamp(26px,4.5vw,46px);letter-spacing:.025em;line-height:1.3;margin:5px 0 12px}
+p{margin:0;color:var(--soft)}.buttons{gap:10px}.buttons a{padding:12px 17px;font-weight:600;font-size:15px;border:1px solid var(--ink);border-radius:5px}
+.buttons a:first-child{color:white;background:var(--ink)}.buttons a:hover{background:var(--accent);color:white;border-color:var(--accent)}
+figure{margin:0 0 38px}img{display:block;width:100%;height:auto;border:1px solid var(--line)}figcaption{margin-top:10px;font-size:14px;color:var(--soft)}
+h2{font-size:21px;margin:0 0 14px}.files{display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px;margin-bottom:36px}
+.files a{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-top:1px solid var(--line);gap:14px}
+.files span{font-size:14px;color:var(--soft)}.note{max-width:58em;line-height:1.9}
+footer{margin-top:34px;padding:22px 0 36px;border-top:1px solid var(--line);gap:10px}
+@media(max-width:760px){.files{grid-template-columns:1fr}.files span{font-size:13px}section{padding:26px 0 22px}header{padding:14px 0}body{font-size:15px}.buttons a{padding:11px 13px}nav{gap:12px}figure{margin-bottom:28px}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../"><strong>雙拾</strong></a><nav><a href="../#/map">校园地图</a><a href="https://github.com/S1monS1ck/shuangshi/tree/main/pages-preview/model">GitHub 源码 ↗</a></nav></header>
+<section>
+<div><small>厦门双十中学 · 学生校园影像计划</small>
+<h1>枋湖校区建模参考包</h1>
+<p>15 个建筑平面、23 条闭合轮廓、21 个地点标注与 5 张校园实景。</p></div>
+<div class="buttons"><a href="fanghu.zip" download="shuangshi-fanghu.zip">下载完整包 ↓ 3.0 MB</a><a href="model.json">读取 JSON</a></div>
+</section>
+<figure><a href="overview.png"><img src="overview.png" alt="枋湖校区建筑编号图，B01 至 B15 与 DXF 图层和 OBJ 对象一一对应" width="3520" height="2240"></a>
+<figcaption>点图放大 · 图上方未校准正北，轮廓仅供布局参考。<a href="guide.txt">查看建模说明</a></figcaption></figure>
+<h2>单独取用</h2>
+<div class="files">
+<a href="Fanghu.dxf" download><b>CAD 分层图纸</b><span>DXF · 23 条闭合线 ↓</span></a>
+<a href="Buildings.obj" download><b>建筑平面网格</b><span>OBJ · 15 个对象 ↓</span></a>
+<a href="Buildings.svg"><b>建筑矢量轮廓</b><span>SVG · 无地名 ↗</span></a>
+<a href="Plan.png"><b>无字配准底图</b><span>PNG · 2468 × 1652 ↗</span></a>
+<a href="Index.csv" download><b>图层编号表</b><span>CSV · 轮廓和范围 ↓</span></a>
+<a href="Places.csv" download><b>地点标注表</b><span>CSV · 21 个位置 ↓</span></a>
+<a href="../assets/fanghu-plan.svg"><b>网站原版地图</b><span>SVG · 带地名 ↗</span></a>
+<a href="https://github.com/S1monS1ck/shuangshi/tree/main/pages-preview/model/source"><b>绘图与导出脚本</b><span>Python · GitHub ↗</span></a>
+</div>
+<h2>先校准，再拉伸</h2>
+<p class="note">底图左下角为原点，范围为 1234 × 826 个相对单位。用实测距离设定比例，再核对楼栋划分和楼高。OBJ 中的建筑都是平面，部分轮廓包含连廊。查看<a href="Index.csv">图层编号表</a>可对照中文地名。</p>
+<footer><span>原创 Python 脚本采用 <a href="source/LICENSE">MIT</a> 许可 · <a href="NOTICE.txt">素材说明</a></span>
+<span>轮廓参考 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a></span></footer>
+</main>
+</body>
+</html>

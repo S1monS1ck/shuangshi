@@ -1,0 +1,11 @@
+雙拾 · 枋湖校区建模参考包
+
+原创 Python 脚本 export.py 和 trace-clean.py 按 MIT License 发布。许可全文见脚本目录的 LICENSE。
+图像、照片、地图数据和模型文件单独列出来源，未纳入上述软件许可。
+地图资料参考 © OpenStreetMap contributors，相关 OSM 数据适用 ODbL 1.0。
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+建筑轮廓参考同学提供的校园示意截图。地点名称与照片来自雙拾项目。
+建模可参考图示布局，使用照片或第三方素材时请核实相应授权。
+数据说明 https://github.com/S1monS1ck/shuangshi/blob/main/pages-preview/MAP-SOURCES.md
+项目主页 https://s1mons1ck.github.io/shuangshi/model/
